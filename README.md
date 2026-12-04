@@ -11,9 +11,9 @@
  <img height="165" src="https://github-stats-extended.vercel.app/api?username=smandroulaki&hide_rank=true&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=tokyonight&bg_color=00000000&hide_border=true" alt="stats" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=smandroulaki&bg_color=00000000&color=4f46e5&line=4f46e5&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
+</p> -->
 
 ### 🛠️ Tech Stack
 
